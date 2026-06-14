@@ -33360,5 +33360,12 @@
     "author": "Viggo Meesters",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Open .pptx slide decks as read-only slide text, notes, media, and package diagnostics.",
     "repo": "viggomeesters/obsidian-slide-deck-viewer"
+  },
+  {
+    "id": "vault-to-dify",
+    "name": "Vault2Dify",
+    "author": "WenBin",
+    "description": "Sync selected Markdown notes to a Dify Knowledge Base.",
+    "repo": "BeatsAD/Vault2Dify"
   }
 ]
